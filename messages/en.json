@@ -13,7 +13,7 @@
     "job": "Front-End / Full Stack Software Engineer",
     "highlight": "React, Node, TypeScript",
     "openToWork": "Open to Front-End and Full Stack roles with React and TypeScript",
-    "summary": "Software engineer with a strong focus on React, TypeScript, and frontend architecture. At UOL, I contributed to technical decisions and the evolution of applications on platforms with millions of monthly visits, working on component composition, state organization, and performance optimization. I collaborate with UX/UI to turn product needs into consistent, maintainable interfaces.\n\nMy experience also covers backend development with Node.js, APIs, and relational databases, connecting interfaces to business logic and data persistence. This full stack work includes replacing a third-party FAQ solution with an in-house system that reduced operating costs, and campaign automation tools adopted by the Operations team.",
+    "summary": "I’m a software engineer focused on frontend architecture with React and TypeScript, with full-stack experience in Node.js, APIs, and relational databases. At Serasa Experian, I work as a Software Development Specialist on programmatic advertising for web and mobile apps. I build native ad layouts in Google Ad Manager and work with UX, App, and Marketing teams on implementation, with a focus on performance and automated testing.\n\nAt UOL, I contributed to architecture decisions and helped evolve applications serving millions of visits per month. I developed an in-house FAQ system that reduced operating costs and campaign automation tools adopted by the Operations team.",
     "about": "Corinthians fan, music and POP culture enthusiast.",
     "age": "years old",
     "degree": "Bachelor's in Computer Science",
@@ -25,10 +25,31 @@
     "usedTechs": "Technologies Used",
     "jobs": [
       {
+        "name": "Serasa Experian",
+        "role": "Software Development Specialist",
+        "imageUrl": "/serasaexperian-logo.jpg",
+        "time": "2026 - Present",
+        "description": "AdTech & Programmatic Advertising\nDevelop layouts for native ad creatives in Google Ad Manager (GAM) and implement ad serving through GAM for web and app.\n\nCross-team Collaboration\nCollaborate with UX, App, and Marketing teams on ad implementation. Manage the workflow in Jira using a Kanban board to track priorities and deliveries.\n\nPerformance & Quality\nFocus on performance, automated unit testing, validation in delivery workflows, and vulnerability management.",
+        "techs": [
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "NextJS",
+          "NodeJs",
+          "Jest",
+          "Sass (Scss)",
+          "Tailwind",
+          "Git",
+          "CSS",
+          "HTML",
+          "Jira"
+        ]
+      },
+      {
         "name": "UOL",
         "role": "Full Stack Developer",
         "imageUrl": "/logo-uol.png",
-        "time": "2020 - currently",
+        "time": "2020 - 2026",
         "description": "Architecture & High-Impact Frontend\nProgressed from feature delivery to owning system-wide architecture decisions and driving technical alignment across multiple business units. Architected and led the evolution of React/TypeScript applications on platforms handling millions of monthly visits — prioritizing scalability, maintainability, and performance. Defined componentization standards, global state contracts, and module structures for multidisciplinary teams.\n\nAdTech & Programmatic Advertising\nIntegrated Google Ad Manager, Prebid, and proprietary Ad Server infrastructure, implementing bidding logic and ad inventory management across high-traffic portals. Ensured high availability and consistent performance under variable load.\n\nInterfaces & Component Libraries\nBuilt React/TypeScript interfaces with component libraries, following visual standards and collaborating with UX/UI (Figma, Adobe XD, Zeplin). Applied existing components to product needs, focusing on visual consistency.\n\nCross-team Collaboration\nWorked closely with Data (Analytics), Backend teams from other business areas, and Infrastructure to deliver robust, integrated solutions and ensure alignment with company-wide technical strategies. Used Jira and Kanban board to manage team workflow, track priorities, and keep delivery pace visible.\n\nPerformance & Quality\nOptimized critical applications with focus on code splitting, lazy loading, and Web Vitals. Implemented automated testing with Vitest, improving reliability and code coverage across large-scale codebases.\n\nAutomation & Internal Systems\nLed development of UOL's new FAQ system, replacing a third-party solution and significantly cutting operational costs. Designed automation tooling for bulk ad campaign publishing, adopted by Operations teams.",
         "techs": [
           "TypeScript",
@@ -136,11 +157,7 @@
         "solution": "Node.js and TypeScript REST API consumed by Formula One Next.",
         "techDecisions": "Express with separate routes, controllers, and data layers to organize responsibilities.",
         "outcome": "Production API consumed by Formula One Next, with low layer coupling, extensible structure for new season data, and full TypeScript contracts ensuring safe changes across all endpoints.",
-        "techs": [
-          "Node.js",
-          "Express",
-          "TypeScript"
-        ],
+        "techs": ["Node.js", "Express", "TypeScript"],
         "demoNote": ""
       },
       {
@@ -198,8 +215,13 @@
       },
       {
         "icon": "",
-        "title": "Performance and testing",
-        "description": "At UOL, I worked with code splitting, lazy loading, and Web Vitals. In Taskboard, Vitest covers sensitive API flows."
+        "title": "Performance",
+        "description": "At UOL, I worked with code splitting, lazy loading, and Web Vitals on high-traffic applications."
+      },
+      {
+        "icon": "",
+        "title": "Testing and delivery quality",
+        "description": "At Serasa Experian, I use Jest for unit testing and work on validation in delivery workflows and vulnerability management. In Taskboard, I use Vitest to cover critical API flows."
       }
     ]
   },

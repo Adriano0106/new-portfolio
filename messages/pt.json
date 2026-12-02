@@ -13,7 +13,7 @@
     "job": "Engenheiro de Software Front-End / Full Stack",
     "highlight": "React, Node, TypeScript",
     "openToWork": "Aberto a oportunidades Front-End e Full Stack com React e TypeScript",
-    "summary": "Engenheiro de software com forte atuação em React, TypeScript e arquitetura frontend. No UOL, participei de decisões técnicas e da evolução de aplicações em plataformas com milhões de acessos mensais, trabalhando com composição de componentes, organização de estado e otimização de performance. Colaboro com UX/UI para transformar as necessidades do produto em interfaces consistentes e fáceis de manter.\n\nMinha experiência também abrange backend com Node.js, APIs e bancos de dados relacionais, conectando a interface às regras de negócio e à persistência de dados. Essa atuação full stack está presente em entregas como a substituição de uma solução terceirizada de FAQ por um sistema próprio, com redução de custos operacionais, e ferramentas de automação de campanhas adotadas pelo time de operações.",
+    "summary": "Engenheiro de software com foco em arquitetura frontend com React e TypeScript e experiência full stack com Node.js, APIs e bancos de dados relacionais. Na Serasa Experian, atuo como Especialista de Desenvolvimento de Software em publicidade programática para web e app. Desenvolvo layouts de anúncios nativos no Google Ad Manager e colaboro com os times de UX, App e Marketing na implementação, com foco em performance e testes automatizados.\n\nNo UOL, contribuí para decisões de arquitetura e para a evolução de aplicações com milhões de acessos mensais. Entre as entregas, desenvolvi um sistema interno de FAQ que reduziu custos operacionais e ferramentas de automação de campanhas adotadas pelo time de operações.",
     "about": "Corinthiano, fã de música e cultura POP.",
     "age": "anos",
     "degree": "Bacharel em Ciência da Computação",
@@ -25,10 +25,31 @@
     "usedTechs": "Tecnologias Utilizadas",
     "jobs": [
       {
+        "name": "Serasa Experian",
+        "role": "Especialista de Desenvolvimento de Software",
+        "imageUrl": "/serasaexperian-logo.jpg",
+        "time": "2026 - atualmente",
+        "description": "AdTech & Publicidade Programática\nDesenvolvimento de layouts para criativos nativos no Google Ad Manager (GAM) e implementação de publicidade via GAM para Web e App.\n\nColaboração entre Times\nColaboração com os times de UX, App e Marketing na implementação de publicidade. Gestão do fluxo de trabalho no Jira com quadro Kanban para acompanhar prioridades e entregas.\n\nPerformance & Qualidade\nFoco em performance, testes unitários automatizados, validações nos fluxos de entrega e gestão de vulnerabilidades.",
+        "techs": [
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "NextJS",
+          "NodeJs",
+          "Jest",
+          "Sass (Scss)",
+          "Tailwind",
+          "Git",
+          "CSS",
+          "HTML",
+          "Jira"
+        ]
+      },
+      {
         "name": "UOL",
         "role": "Desenvolvedor Full Stack",
         "imageUrl": "/logo-uol.png",
-        "time": "2020 - atualmente",
+        "time": "2020 - 2026",
         "description": "Arquitetura & Frontend de Alto Impacto\nEvolução de entrega de features para liderança nas decisões arquiteturais e alinhamento técnico entre diferentes unidades de negócio. Arquitetou e liderou a evolução de aplicações React/TypeScript em plataformas com milhões de acessos mensais, priorizando escalabilidade, manutenibilidade e performance. Definiu padrões de componentização, contratos de estado global e estrutura de módulos para times multidisciplinares.\n\nAdTech & Publicidade Programática\nIntegrou Google Ad Manager, Prebid e Ad Server proprietário, implementando lógica de bidding e gestão de inventário publicitário em portais de alto tráfego. Garantiu alta disponibilidade e performance consistente sob carga variável.\n\nInterfaces & Bibliotecas de Componentes\nConstrução de interfaces React/TypeScript com bibliotecas de componentes, seguindo padrões visuais e colaborando com UX/UI (Figma, Adobe XD, Zeplin). Aplicação de componentes existentes às necessidades do produto, com foco em consistência visual.\n\nColaboração entre times\nAtuação próxima com times de Dados (Analytics), times de Back End de outras áreas da empresa e com o time de Infraestrutura, garantindo integração robusta, alinhamento técnico e entrega de soluções completas. Gestão do fluxo de trabalho via Jira com quadro Kanban para acompanhamento de prioridades e entregas.\n\nPerformance & Qualidade\nOtimizou aplicações críticas com foco em code splitting, lazy loading e Web Vitals. Implementou testes automatizados com Vitest, elevando a confiabilidade e cobertura de código em bases de maior escala.\n\nAutomação & Sistemas Internos\nLiderou o desenvolvimento do novo sistema de FAQ do UOL, substituindo solução terceirizada e reduzindo significativamente custos operacionais. Projetou ferramentas de automação para publicação em lote de campanhas, adotadas pelo time de operações.",
         "techs": [
           "TypeScript",
@@ -136,11 +157,7 @@
         "solution": "REST API em Node.js e TypeScript consumida pelo Formula One Next.",
         "techDecisions": "Express e separação entre routes, controllers e data para organizar responsabilidades.",
         "outcome": "API em produção consumida pela aplicação Formula One Next, com baixo acoplamento entre camadas, estrutura extensível para novos dados de temporada e contratos TypeScript garantindo mudanças seguras em todos os endpoints.",
-        "techs": [
-          "Node.js",
-          "Express",
-          "TypeScript"
-        ],
+        "techs": ["Node.js", "Express", "TypeScript"],
         "demoNote": ""
       },
       {
@@ -198,8 +215,13 @@
       },
       {
         "icon": "",
-        "title": "Performance e testes",
-        "description": "No UOL, trabalhei com code splitting, lazy loading e Web Vitals. No Taskboard, Vitest cobre fluxos sensíveis da API."
+        "title": "Performance",
+        "description": "No UOL, trabalhei com code splitting, lazy loading e Web Vitals em aplicações de alto tráfego."
+      },
+      {
+        "icon": "",
+        "title": "Testes e qualidade das entregas",
+        "description": "Na Serasa Experian, uso Jest para testes unitários e trabalho com validações nos fluxos de entrega e gestão de vulnerabilidades. No Taskboard, uso Vitest para cobrir fluxos críticos da API."
       }
     ]
   },
